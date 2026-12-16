@@ -1,6 +1,6 @@
 # Well Market
 
-Site institucional da Well Market para apresentar a proposta de mini mercado autônomo a síndicos, condomínios e empresas da Grande Vitória.
+Site institucional da Well Market, empresa de mini mercados autônomos e vending machines de snacks, bebidas e café para condomínios, empresas, indústrias, hospitais, clínicas, academias, universidades, hotéis, escritórios e outros espaços na Grande Vitória.
 
 ## Tecnologia
 
