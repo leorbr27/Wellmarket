@@ -1,4 +1,4 @@
-# Well Market — guia do site estático
+# Well Market — mini mercados autônomos e vending machines
 
 O site público foi convertido para HTML, CSS e JavaScript puros. Não é necessário instalar dependências, executar servidor de desenvolvimento, compilar o projeto ou manter React/TSX para publicar o site.
 
